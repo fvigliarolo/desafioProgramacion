@@ -1,3 +1,22 @@
+/*
+Challenge:
+You are given two sorted arrays, `list1` and `list2`.
+
+Merge the two arrays into one sorted array. The resulting array should be created by combining the elements of the two input arrays while maintaining the sorted order.
+
+Return the merged sorted array.
+
+Examples:
+
+Input: list1 = [1, 2, 4], list2 = [1, 3, 4]
+Output: [1, 1, 2, 3, 4, 4]
+
+Input: list1 = [], list2 = []
+Output: []
+
+Input: list1 = [], list2 = [0]
+Output: [0]
+*/
 let mergeTwoLists = function(list1, list2) {
     let result = list1;
     let flag;

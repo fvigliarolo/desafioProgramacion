@@ -1,3 +1,16 @@
+/**
+ * The challenge is to convert a given Roman numeral string into an integer.
+ * Roman numerals are represented by seven symbols: I, V, X, L, C, D, and M,
+ * each with a specific value. The task involves handling both additive and 
+ * subtractive cases, where smaller numerals placed before larger ones 
+ * indicate subtraction (e.g., IV = 4, IX = 9).
+ *
+ * The solution must correctly interpret the Roman numeral rules, including:
+ * - Additive cases: symbols are summed when written largest to smallest.
+ * - Subtractive cases: specific combinations like IV, IX, XL, XC, CD, and CM.
+ * The goal is to implement a function that processes the input string and 
+ * returns the corresponding integer value.
+ */
 let romanToInt = function (s) {
     let values = {
         I: 1,
@@ -56,3 +69,9 @@ return valor;
 
 let s = 'IV';
 console.log(romanToInt(s)); // Output: 4
+s = 'IX';
+console.log(romanToInt(s)); // Output: 9
+s = 'LVIII';
+console.log(romanToInt(s)); // Output: 58
+s = 'MCMXCIV';
+console.log(romanToInt(s)); // Output: 1994
